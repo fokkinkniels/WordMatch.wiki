@@ -27,3 +27,19 @@ Dit zijn de user stories van mijn project op volgorde van prioriteit. Onder de u
     - Als er een fout antwoord ingevuld word moet er een 'red flag' bij komen te staan
     - Er moet een database zijn met correcte antwoorden
     - Er moeten woorden aan de database toegevoegd kunnen worden
+
+## Requirements
+
+### U1
+
+  - [x] Flowchart van het spel maken [(flowchart)](https://github.com/fokkinkniels/WordMatch/blob/main/Documentatie/WoordMatch_Flowchart_Game.png)
+  - [x] Regels uitschrijven [(spelregels)](https://github.com/fokkinkniels/WordMatch/blob/main/Documentatie/Regels.md)
+  - [x] Flowchart applicatie maken [(flowchart)](https://github.com/fokkinkniels/WordMatch/blob/main/Documentatie/WoordMatch_Flowchart_Application_Frontend.png)
+  - [ ] Homepage ontwerpen
+  - [ ] Login ontwerpen
+  - [ ] Regel pagina ontwerpen
+  - [ ] Spel pagina's ontwerpen
+  - [ ] Score pagina ontwerpen
+  - [ ] Vrienden pagina's ontwerpen
+  - [ ] User test maken
+  - [ ] Design testen
