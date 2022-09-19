@@ -35,11 +35,10 @@ Dit zijn de user stories van mijn project op volgorde van prioriteit. Onder de u
   - [x] Flowchart van het spel maken [(flowchart)](https://github.com/fokkinkniels/WordMatch/blob/main/Documentatie/WoordMatch_Flowchart_Game.png)
   - [x] Regels uitschrijven [(spelregels)](https://github.com/fokkinkniels/WordMatch/blob/main/Documentatie/Regels.md)
   - [x] Flowchart applicatie maken [(flowchart)](https://github.com/fokkinkniels/WordMatch/blob/main/Documentatie/WoordMatch_Flowchart_Application_Frontend.png)
-  - [x] Homepage ontwerpen
-  - [x] Login ontwerpen
-  - [x] Regel pagina ontwerpen
-  - [x] Spel pagina's ontwerpen
-  - [x] Score pagina ontwerpen
-  - [x] Vrienden pagina's ontwerpen
+  - [x] Homepage ontwerpen [(Design)](https://github.com/fokkinkniels/WordMatch/blob/main/Documentatie/Design_01/iPhone%2012%20Pro%20Max%20%E2%80%93%20Main%20Menu.png)
+  - [x] Login ontwerpen [(Design)](https://github.com/fokkinkniels/WordMatch/blob/main/Documentatie/Design_01/iPhone%2012%20Pro%20Max%20%E2%80%93%20Speel%20%E2%80%93%201.png)
+  - [x] Spel pagina's ontwerpen  [(Design)](https://github.com/fokkinkniels/WordMatch/blob/main/Documentatie/Design_01/iPhone%2012%20Pro%20Max%20%E2%80%93%20Spelen%20-%20Woord%20%E2%80%93%201.png)
+  - [x] Score pagina ontwerpen  [(Design)](https://github.com/fokkinkniels/WordMatch/blob/main/Documentatie/Design_01/iPhone%2012%20Pro%20Max%20%E2%80%93%20Spelen%20-%20Woord%20%E2%80%93%202.png)
+  - [x] Vrienden pagina's ontwerpen   [(Design)](https://github.com/fokkinkniels/WordMatch/blob/main/Documentatie/Design_01/iPhone%2012%20Pro%20Max%20%E2%80%93%20Vrienden.png)
   - [ ] User test maken
   - [ ] Design testen
