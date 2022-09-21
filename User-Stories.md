@@ -28,7 +28,7 @@ Dit zijn de user stories van mijn project op volgorde van prioriteit. Onder de u
     - Er moet een database zijn met correcte antwoorden
     - Er moeten woorden aan de database toegevoegd kunnen worden
 
-- **U5** Karel wil met zijn vrienden samen het spel spelen, daarvoor wil hij een vriendenlijst zodat hij ze uit kan nodigen om zijn lobby te joinen.
+- **U5** Als Karel wil ik een lobby met een vriendenlijst zodat ik ze kan uitnodigen om samen het spel te spelen
     - Er moet een pagina met een vriendenlijst komen
     - Er moet een functionaliteit zijn om nieuwe vrienden te zoeken
     - Je moet vrienden en verzoek kunnen sturen om samen het spel te spelen
