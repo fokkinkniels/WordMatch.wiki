@@ -1,4 +1,4 @@
-## Sprint 1 
+# Sprint 1 
 
 ### Persoonlijke project
 Voor mijn persoonlijke project ga ik een spel maken. Het spel is gebaseerd op [woord wizard](https://www.megableu.com/regles-jeu/woordwizard-flashbac.pdf), een bord spelletje dat ik soms met mijn zusje speel. Het spel draait erom wie er de meest creatieve woorden kan bedenken binnen een categorie met een specifieke begin letter, op de Wiki van mijn project heb ik het spel en de regels verder uitgelegd. 
