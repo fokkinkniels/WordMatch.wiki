@@ -9,7 +9,7 @@ Karel is een jongen van 21 die in zijn vrije tijd graag gamet met zijn vrienden 
 Dit zijn de user stories van mijn project op volgorde van prioriteit. Onder de user stories staan de gerelateerde acceptatiecriteria:
 
 
-- **U1** Karel wil een makkelijk en overzichtelijk interface zodat het spel makkelijk is uit te leggen aan zijn vrienden dit het nog nooit gespeeld hebben. 
+- **U1** Als Karel wil ik een makkelijk en overzichtelijk interface zodat het spel makkelijk is uit te leggen aan zijn vrienden dit het nog nooit gespeeld hebben. 
   - Er moet een UI gemaakt worden
   - De regels moeten uitgelegd worden
   - De UI moet getest zijn om aan te tonen dat hij overzichtelijk is
@@ -19,16 +19,16 @@ Dit zijn de user stories van mijn project op volgorde van prioriteit. Onder de u
     - Er moeten twee of meerdere applicaties met elkaar verbonden kunnen worden
 
 
-- **U3** Karel wil kunnen zien wie er het meeste punten heeft verdient van hem en zijn vrienden zodat hij kan zien wie er gewonnen heeft. 
+- **U3** Als Karel wil ik kunnen zien wie er het meeste punten heeft verdient van hem en zijn vrienden zodat hij kan zien wie er gewonnen heeft. 
     - Er moet een pagina zijn waar alle behaalde scores op tezien zijn
 
 
-- **U4** Karel wil een feature die antwoorden nakijkt zodat er geen foute antwoorden goed gerekend kunnen worden. 
+- **U4** Als Karel wil ik een feature die antwoorden nakijkt zodat er geen foute antwoorden goed gerekend kunnen worden. 
     - Als er een fout antwoord ingevuld word moet er een 'red flag' bij komen te staan
     - Er moet een database zijn met correcte antwoorden
     - Er moeten woorden aan de database toegevoegd kunnen worden
 
-- **U5** Als Karel wil ik een lobby met een vriendenlijst zodat ik ze kan uitnodigen om samen het spel te spelen
+- **U5** Als Karel wil ik een lobby met een vriendenlijst zodat ik mijn vrienden kan uitnodigen om samen het spel te spelen
     - Er moet een pagina met een vriendenlijst komen
     - Er moet een functionaliteit zijn om nieuwe vrienden te zoeken
     - Je moet vrienden en verzoek kunnen sturen om samen het spel te spelen
