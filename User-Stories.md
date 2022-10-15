@@ -47,3 +47,12 @@ Dit zijn de user stories van mijn project op volgorde van prioriteit. Onder de u
   - [x] Vrienden pagina's ontwerpen   [(Design)](https://github.com/fokkinkniels/WordMatch/blob/main/Documentatie/Design_01/iPhone%2012%20Pro%20Max%20%E2%80%93%20Vrienden.png)
   - [ ] User test maken
   - [ ] Design testen
+
+### U5
+
+  - [x] Een Database met gebruikers info en vriendenlijst maken.
+  - [x] Een Api opzetten om gegeven van de database op te halen en naar te schrijven.
+  - [ ] Een frontend maken waarin een gebruiker zijn/haar vrienden kan zien
+  - [ ] Een frontend maken waar een gebruiker vrienden kan zoeken en toevoegen.
+  - [ ] Een knop maken waarmee je een spel verzoek naar een vriend kunt sturen.
+ 
