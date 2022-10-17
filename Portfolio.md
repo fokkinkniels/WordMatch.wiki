@@ -70,3 +70,63 @@ Dit is waar ik schat te zijn que leerdoelen, onder de tabel staan de leerdoelen 
 - **8. Professional**
 
    Professional is **Beginning** want het groepsproject gaat heel goed, we hebben een goede werksfeer en weken goed met scrum. Als er iets niet lekker loop laat ik dit meestal ook gelijk weten. Ik heb ook al 2 feedpulse momenten gehad met Leon, waarin ik goede feedback heb gehad en ben hier meteen mee aan de slag gegaan.
+
+
+
+# Sprint 2
+
+### Persoonlijke project
+
+Voor mijn persoonlijke project ben ik aan de slag gegaan met een vriendenservice maken. Met deze service kan je vrienden opzoeken en toevoegen aan je profiel, ook kun je ze een uitnodiging sturen om een spelletje met je te spelen. Hiervoor heb ik een database opgezet in MongoDB en een API gemaakt in spring boot. Ook heb ik een hele simpele front end om de functionaliteit van de API te laten zien, deze front-end heeft nog geen Css.
+
+### Groep Project
+
+In het groepsproject heb ik de endpoints gemaakt voor de restaurant API, ook heb ik unit tests geschreven voor deze API.
+
+![image](https://user-images.githubusercontent.com/60216993/196159606-90732974-7bac-4ec3-8a68-359120aba0a2.png)
+
+
+### Wat in sprint 3
+
+In sprint 3 ga ik een begin maken aan de game zelf, dit houd in een front-end opzetten en de multiplayer maken. Zodat als je een vriend een verzoek stuurt tot een spel spelen je ook samen in een lobby komt en het spel kunt gaan spelen.
+
+
+### Leerdoelen
+
+Dit is waar ik schat te zijn que leerdoelen, onder de tabel staan de leerdoelen apart met een kleine uitleg.
+
+| Leerdoel | Advanced| Proficient|Beginning |Orienting |Undefined
+| ------------- |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+|Web application                 | | | |X| |
+|Software quality                | | | | |X|
+|Agile method                    | | | |X| |
+|CI/CD                           | | | | |X|
+|Cultural differences and ethics | | | | |X|
+|Requirements and design         | | | |X| |
+|Business processes              | | | |X| |
+|Professional                    | | |X| | |
+
+- **1. Web application**
+
+
+- **2. Software quality**
+
+
+- **3. Agile method**
+
+
+- **4.  CI/CD**
+
+
+- **5. Cultural differences and ethics**
+
+
+- **6. Requirements and design**
+
+
+- **7. Business processes**
+
+
+- **8. Professional**
+
+
