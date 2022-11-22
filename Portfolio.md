@@ -139,3 +139,37 @@ Dit is waar ik schat te zijn qua leerdoelen, onder de tabel staan de leerdoelen 
 - **8. Professional**
 
    Professional staat ook nog op **Beginning** het groepsproject gaat goed alleen moeten we een betere communicatie hebben binnen het groepje en ik ben helaas wat vaker afwezig geweest i.v.m. ziekte of het openbaar vervoer.
+
+# Sprint 3
+
+### Persoonlijke project
+In mijn persoonlijke project ben ik bezig geweest met een websocket server op te zetten en deze te koppelen aan mijn client applicatie.
+Voor de websockets gebruik ik een javascript package genaamd socket.io hiermee kun je ‘gemakkelijk’ requests sturen naar een websocket server en zo communiceren met eventuele andere client of de server. Ik gebruik deze websocket server om een real time connectie te maken tussen verschillende clients zodat er in real time berichten naar elkaar verstuurd kunnen worden en later de data van het spel.
+
+![2022-11-22-16-09-43](https://user-images.githubusercontent.com/60216993/203352283-f0a8b6ab-e597-4979-9041-4c0c4c226310.gif)
+
+
+### Groep Project
+Met het groeps project ben ik bezig geweest met tests schrijven voor verschillende services en heb ik wat kleine aanpassingen gedaan aan de backend.
+
+### Wat in sprint 4
+In sprint vier ga ik me meer focussen op het documenteren en alle andere dingen om het project heen omdat ik hier nog weinig tot niks aan gedaan heb en het einde van dit semester toch aardig in zicht begint te komen.
+
+
+### Leerdoelen
+
+Dit is waar ik schat te zijn qua leerdoelen, onder de tabel staan de leerdoelen apart met een kleine uitleg.
+
+| Leerdoel | Advanced| Proficient | Beginning | Orienting | Undefined
+| ------------- |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+|Web application                 | | | |X| |
+|Software quality                | | | | |X|
+|Agile method                    | | | |X| |
+|CI/CD                           | | | |X| |
+|Cultural differences and ethics | | | | |X|
+|Requirements and design         | | | |X| |
+|Business processes              | | | |X| |
+|Professional                    | | |X| | |
+
+Ik heb het gevoel dat mijn leerdoelen nog hetzelfde zijn als bij vorige sprint aangezien ik alleen maar met programmeren bezig ben geweest en met functionaliteit maken en niet meer leerdoelen aantonen via bijvoorbeeld onderzoeken of dingen om het project heen te maken. Ook heb ik lang vast gelopen op dat ik mijn websockets niet aan de praat kreeg wat me ook veel tijd heeft gekost. Dus ondanks dat ik wel veel met het project bezig ben geweest naar mijn idee helaas geen vooruitgang in leerdoelen.
+
