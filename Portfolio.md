@@ -26,7 +26,7 @@ In sprint 2 ga ik beginnen met userstory 1 af te maken, hiervoor moet ik een use
 
 ### Leerdoelen
 
-Dit is waar ik schat te zijn que leerdoelen, onder de tabel staan de leerdoelen apart met een kleine uitleg.
+Dit is waar ik schat te zijn qua leerdoelen, onder de tabel staan de leerdoelen apart met een kleine uitleg.
 
 | Leerdoel | Advanced| Proficient|Beginning |Orienting |Undefined
 | ------------- |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
@@ -78,6 +78,7 @@ Dit is waar ik schat te zijn que leerdoelen, onder de tabel staan de leerdoelen 
 ### Persoonlijke project
 
 Voor mijn persoonlijke project ben ik aan de slag gegaan met een vriendenservice maken. Met deze service kan je vrienden opzoeken en toevoegen aan je profiel, ook kun je ze een uitnodiging sturen om een spelletje met je te spelen. Hiervoor heb ik een database opgezet in MongoDB en een API gemaakt in spring boot. Ook heb ik een hele simpele front end om de functionaliteit van de API te laten zien, deze front-end heeft nog geen Css.
+Ik ben ook een hele tijd bezig geweest om de Google Login te koppelen aan mijn applicatie, dit is echter niet gelukt omdat de beschikbare packages niet meer ondersteund werden door google en de ene package die zou moeten werken met de nieuwe API versie kreeg ik niet aan de praat.
 
 ### Groep Project
 
@@ -93,14 +94,14 @@ In sprint 3 ga ik een begin maken aan de game zelf, dit houd in een front-end op
 
 ### Leerdoelen
 
-Dit is waar ik schat te zijn que leerdoelen, onder de tabel staan de leerdoelen apart met een kleine uitleg.
+Dit is waar ik schat te zijn qua leerdoelen, onder de tabel staan de leerdoelen apart met een kleine uitleg.
 
 | Leerdoel | Advanced| Proficient|Beginning |Orienting |Undefined
 | ------------- |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |Web application                 | | | |X| |
 |Software quality                | | | | |X|
 |Agile method                    | | | |X| |
-|CI/CD                           | | | | |X|
+|CI/CD                           | | | |X| |
 |Cultural differences and ethics | | | | |X|
 |Requirements and design         | | | |X| |
 |Business processes              | | | |X| |
@@ -108,25 +109,33 @@ Dit is waar ik schat te zijn que leerdoelen, onder de tabel staan de leerdoelen 
 
 - **1. Web application**
 
+   Aangezien mijn huidige webpagina nog plain html is zonder css, denk ik dat ik hier nogsteeds op **Orienting** sta
 
 - **2. Software quality**
 
+   Software quality is nog **Undefined** omdat ik nog helemaal niet met code schrijven bezig ben geweest.
 
 - **3. Agile method**
 
+   Voor Agile Method denk ik dat ik van **Orienting** naar **Beginning** ben gegaan, we hebben nu een aantal opleveringen gehad en daarna retrospectives gehouden. Ook proberen we elke week een standup te doen.
 
 - **4.  CI/CD**
+
+   Voor CI/CD sta ik op **Orienting** omdat ik in het groepsproject bezig ben geweest met testen schrijven voor de API waarmee hij automatisch naar een live server wordt gepushed.
 
 
 - **5. Cultural differences and ethics**
 
+   Cultural differences and ethics is nog **Undefined** want ik heb me hier nog helemaal niet mee bezig gehouden.
 
 - **6. Requirements and design**
 
+   Voor Requirements and Design vind ik dat ik op **Orienting** sta, Ik ben een hoop bezig geweest met het uitdenken van hoe mijn applicatie moet lopen alleen moet meer op acceptence testen van mijn gestelde doelen.
 
 - **7. Business processes**
 
+   Bussiness Process is nog hetzelfde ben hier nog niet verder mee gekomen.
 
 - **8. Professional**
 
-
+   Professional staat ook nog op **Beginning** het groepsproject gaat goed alleen moeten we een betere communicatie hebben binnen het groepje en ik ben helaas wat vaker afwezig geweest i.v.m. ziekte of het openbaar vervoer.
