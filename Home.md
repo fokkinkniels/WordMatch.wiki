@@ -6,8 +6,8 @@ Op deze wiki zal ik al mijn documentatie van het project zetten zowel als mijn p
 
 Dit zijn de andere repositories waar mijn project in zit:
 
-#### Frontend: https://github.com/fokkinkniels/WordMatch_Frontend
+**Frontend**: https://github.com/fokkinkniels/WordMatch_Frontend
 
-#### Api: https://github.com/fokkinkniels/Wordmatch_API
+**Api**: https://github.com/fokkinkniels/Wordmatch_API
 
-#### Websocket Server: https://github.com/fokkinkniels/Wordmatch_Websockets
+**Websocket** Server: https://github.com/fokkinkniels/Wordmatch_Websockets
